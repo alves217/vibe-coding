@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Personal Intro Page</title>
+  <link rel="stylesheet" href="style.css">
+  <style>
+    /* Body styling */
+    body {
+      font-family: 'Poppins', sans-serif;
+      margin: 0;
+      padding: 0;
+      background: linear-gradient(135deg, #f0f4f8, #d9e2ec);
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+    }
+
+    /* Hero section */
+    .hero {
+      text-align: center;
+      opacity: 0;
+      animation: fadeIn 1.5s forwards;
+    }
+
+    .hero h1 {
+      font-size: 48px;
+      color: #333;
+    }
+
+    .hero p {
+      font-size: 24px;
+      color: #666;
+      margin: 10px 0 20px;
+    }
+
+    /* Animated button */
+    .hero button {
+      padding: 12px 24px;
+      font-size: 18px;
+      border-radius: 8px;
+      border: none;
+      background-color: #4CAF50;
+      color: white;
+      cursor: pointer;
+      transition: all 0.3s ease; /* smooth hover transition */
+    }
+
+    .hero button:hover {
+      background-color: #45a049;
+      transform: scale(1.05); /* slight zoom on hover */
+      box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+    }
+
+    /* Fade-in animation for hero text */
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(-20px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+  </style>
+</head>
+<body>
+  <section class="hero">
+    <h1>Alves Barretto</h1>
+    <p>Aspiring Frontend Developer</p>
+    <button>View My Projects</button>
+  </section>
+</body>
+</html>
